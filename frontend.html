@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jang Newspaper Final Replica</title>
+</head>
+<body style="margin: 0; padding: 40px; background-color: #555; display: flex; justify-content: center; font-family: 'Times New Roman', serif; box-sizing: border-box;">
+
+    <!-- Main newspaper container with aged paper background color -->
+    <main style="width: 1200px; background-color: rgba(225, 197, 164, 1); padding: 10px; border: 1px solid #c0a080; box-shadow: 0 0 30px rgba(0,0,0,0.7); color: #1a1a1a; position: relative; box-sizing: border-box;">
+
+        <!-- Aged paper texture overlay -->
+        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: url('https://www.transparenttextures.com/patterns/aged-paper.png'); opacity: 0.4; pointer-events: none; z-index: 10;"></div>
+
+        <!-- Header section containing top news stories and logo -->
+        <header style="display: flex; height: 210px; gap: 10px; margin-bottom: 5px; position: relative; z-index: 20;">
+
+            <!-- Left section: Top news stories and main image with caption bars -->
+            <section style="width: 78%; display: flex; flex-direction: column; gap: 6px;">
+
+                <!-- Top three news briefs in bordered boxes -->
+                <div style="display: flex; height: 85px; border: 2px solid #000; background-color: rgba(225, 197, 164, 0.5);">
+                    <!-- Senate Session news -->
+                    <article style="flex: 1; border-right: 2px solid #000; padding: 4px; display: flex; flex-direction: column; gap: 2px;">
+                        <h4 style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); font-weight: 900; font-size: 13px; text-align: center; padding: 3px 2px; text-transform: uppercase; line-height: 1.1; margin: 0; font-family: 'Times New Roman', serif;">SENATE SESSION SUMMONED</h4>
+                        <p style="font-size: 11px; line-height: 1.1; text-align: justify; margin: 0;">
+                            Senate Chairman Wasim Sajjad has called for an emergency meeting. Legal experts are debating the status of the Upper House post-dissolution.
+                        </p>
+                    </article>
+                    <!-- Army Chief news -->
+                    <article style="flex: 1; border-right: 2px solid #000; padding: 4px; display: flex; flex-direction: column; gap: 2px;">
+                        <h4 style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); font-weight: 900; font-size: 13px; text-align: center; padding: 3px 2px; text-transform: uppercase; line-height: 1.1; margin: 0; font-family: 'Times New Roman', serif;">ARMY CHIEF MEETS PRESIDENT</h4>
+                        <p style="font-size: 11px; line-height: 1.1; text-align: justify; margin: 0;">
+                            General Beg assures full support for the interim setup. He emphasized the need for peace and stability during the transition period.
+                        </p>
+                    </article>
+                    <!-- Gulf Crisis news -->
+                    <article style="flex: 1; padding: 4px; display: flex; flex-direction: column; gap: 2px;">
+                        <h4 style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); font-weight: 900; font-size: 13px; text-align: center; padding: 3px 2px; text-transform: uppercase; line-height: 1.1; margin: 0; font-family: 'Times New Roman', serif;">KHALIJM CRISIS DEEPENS</h4>
+                        <p style="font-size: 11px; line-height: 1.1; text-align: justify; margin: 0;">
+                            Global oil prices surge as tensions in the Gulf region escalate. Government assures sufficient fuel reserves are available.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Main image and caption section -->
+                <div style="display: flex; gap: 8px; flex-grow: 1;">
+                    <!-- Leaders image -->
+                    <div style="width: 20%; border: 2px solid #2b1d19; height: 100%; position: relative;">
+                        <img src="images/first.PNG" alt="Leaders" style="width: 100%; height: 100%; display: block; object-fit: cover; filter: sepia(0.3) contrast(1.2);">
+                    </div>
+
+                    <!-- Caption bars and news briefs beside image -->
+                    <div style="width: 80%; display: flex; flex-direction: column; gap: 4px; justify-content: space-between;">
+                        <!-- Top caption bar -->
+                        <div style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 4px 6px; text-align: center; font-weight: bold; display: flex; align-items: center; justify-content: center; border: 1px solid #000; text-transform: uppercase; font-size: 13px; line-height: 1.1;">
+                            State of Emergency Declared Nationwide
+                        </div>
+
+                        <!-- Three column news briefs -->
+                        <div style="display: flex; gap: 8px; align-items: stretch; height: 100%;">
+                            <!-- Accountability First brief -->
+                            <article style="flex: 1; border-right: 1px solid #666; padding-right: 6px; display: flex; flex-direction: column; justify-content: center; font-size: 11px; line-height: 1.1; text-align: justify;">
+                                <b>"Accountability First"</b><br>
+                                I support accountability before elections, says Jam Sadiq. He emphasized that those who looted national wealth must face the law before seeking votes again.
+                            </article>
+                            <!-- Strict Measures brief -->
+                            <article style="flex: 1; border-right: 1px solid #666; padding-right: 6px; display: flex; flex-direction: column; justify-content: center; font-size: 11px; line-height: 1.1; text-align: justify;">
+                                <b>Strict Measures</b><br>
+                                The administration has warned against any disruption. Law enforcement agencies have been put on high alert to maintain order across the province.
+                            </article>
+                            <!-- Judicial Review brief -->
+                            <article style="flex: 1; display: flex; flex-direction: column; justify-content: center; font-size: 11px; line-height: 1.1; text-align: justify;">
+                                <b>Judicial Review</b><br>
+                                Legal experts suggest that the dissolution order will likely be challenged in the Supreme Court, setting the stage for a major constitutional battle.
+                            </article>
+                        </div>
+
+                        <!-- Bottom caption bar -->
+                        <div style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 4px 6px; text-align: center; font-weight: bold; display: flex; align-items: center; justify-content: center; border: 1px solid #000; text-transform: uppercase; font-size: 13px; line-height: 1.1;">
+                            All Four Provincial Assemblies Dissolved; Two Governors Replaced
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right section: Jang newspaper logo -->
+            <div style="width: 22%; border: 3px solid #000; height: 100%; background: rgba(225, 197, 164, 1); display: flex; align-items: center; justify-content: center; position: relative;">
+                <img src="images/jung_logo.PNG" alt="Jang Logo" style="width: 100%; height: 100%; display: block; object-fit: contain; mix-blend-mode: multiply;">
+            </div>
+        </header>
+
+        <!-- Main headline section with multiple caption bars -->
+        <section style="display: flex; flex-direction: column; border: 3px solid #000; margin-bottom: 10px; position: relative; z-index: 20;">
+
+            <!-- Primary headline -->
+            <h1 style="margin: 0; background-color: rgba(90, 72, 58, 1); color: rgba(225, 197, 164, 1); font-size: 42px; font-weight: 900; text-align: center; padding: 10px 5px 5px 5px; line-height: 1; text-transform: capitalize; font-family: 'Times New Roman', serif; letter-spacing: -1px; border-bottom: 2px solid #000;">
+                National Assembly Dissolved' General Elections <br>
+                On 24 October' Jatoi Becomes Caretaker Prime Minister.
+            </h1>
+
+            <!-- First subheadline about Benazir Bhutto -->
+            <div style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 6px; text-align: center; font-size: 14px; font-weight: bold; border-bottom: 1px solid rgba(225, 197, 164, 1); line-height: 1.2;">
+                Benazir Bhutto was a courageous leader and the first woman to head a Muslim nation, leaving an enduring legacy on Pakistan's complex political landscape.
+            </div>
+
+            <!-- Second subheadline about opposition and army -->
+            <div style="background-color: rgba(225, 197, 164, 1); color: #000; padding: 5px; text-align: center; font-size: 15px; font-weight: 800; border-bottom: 1px solid #000; font-style: italic;">
+                Opposition demands immediate date for elections while Army Chief assures support for the democratic process.
+            </div>
+
+            <!-- Third subheadline continuing Benazir legacy -->
+            <div style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 6px; text-align: center; font-size: 14px; font-weight: bold; line-height: 1.2;">
+                As a pioneer of democracy, she inspired millions globally, fighting tirelessly for social justice throughout her influential yet challenging political career.
+            </div>
+        </section>
+
+        <!-- Main content area: Three column layout with articles -->
+        <table style="width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 10px; position: relative; z-index: 20;">
+            <tr>
+                <!-- Left column: Electoral process and constitutional articles -->
+                <td style="width: 30%; vertical-align: top; padding-right: 7px;">
+                    <div style="display: flex; flex-direction: column; gap: 8px;">
+
+                        <!-- Section header -->
+                        <div style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 4px 6px 4px 10px; text-align: left; font-weight: bold; border: 1px solid #000; text-transform: uppercase; font-size: 13px; line-height: 1.1;">
+                            No one will be allowed to obstruct the electoral process.
+                        </div>
+
+                        <!-- Two column articles: Unconstitutional Act and Opposition Rejoices -->
+                        <div style="display: flex; width: 100%; gap: 10px; margin-bottom: 5px;">
+                            <article style="flex:1; display: flex; flex-direction: column; gap: 5px; font-size: 12px; line-height: 1.15; text-align: justify;">
+                                <span style="font-weight: 800; font-size: 13px; display: block; border-bottom: 1px solid #aaa; padding-bottom: 2px; margin-bottom: 4px;">Unconstitutional Act</span>
+                                The act of dissolving the assembly is unconstitutional and illegal, says Benazir Bhutto. We will challenge this in the court of law. The people are with us.
+                            </article>
+                            <article style="flex:1; display: flex; flex-direction: column; gap: 5px; font-size: 12px; line-height: 1.15; text-align: justify;">
+                                <span style="font-weight: 800; font-size: 13px; display: block; border-bottom: 1px solid #aaa; padding-bottom: 2px; margin-bottom: 4px;">Opposition Rejoices</span>
+                                Opposition leaders have termed it a necessary step. They claim the previous government had lost its moral authority to rule due to massive corruption scandals.
+                            </article>
+                        </div>
+
+                        <!-- Caretaker setup header -->
+                        <div style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 4px 6px; text-align: center; font-weight: bold; display: flex; align-items: center; justify-content: center; border: 1px solid #000; text-transform: uppercase; font-size: 13px; line-height: 1.1;">
+                            Caretaker Setup Expected Within 24 Hours
+                        </div>
+
+                        <!-- Article about cabinet consultations -->
+                        <article style="font-size: 12px; line-height: 1.15; text-align: justify; padding: 5px 0;">
+                            Sources in Islamabad reveal that high-level consultations are underway to finalize the interim cabinet. Several prominent names are under consideration for key portfolios including Finance, Foreign Affairs, and Interior. The President is likely to take the nation into confidence regarding the interim administration soon.
+                        </article>
+
+                        <!-- Article about political observers -->
+                        <article style="font-size: 12px; line-height: 1.15; text-align: justify;">
+                            Political observers are closely watching these developments as the composition of the caretaker government will play a crucial role in ensuring free and fair elections. It is expected that a mix of technocrats and seasoned politicians will be inducted to steer the country. The administration has directed all departments to continue routine work.
+                        </article>
+
+                        <!-- Democracy under threat section -->
+                        <div style="flex-grow: 1; border-top: 2px solid #000; padding-top: 5px;">
+                             <h3 style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 4px 6px; text-align: center; font-weight: bold; border: 1px solid #000; text-transform: uppercase; font-size: 13px; line-height: 1.1; margin: 0 0 5px 0;">
+                                Democracy under threat, legal experts warn.
+                             </h3>
+                             <p style="font-size: 12px; line-height: 1.15; text-align: justify; margin: 0;">
+                               Constitutional experts believe that article 58-2(b) has been used controversially. Many argue that while the President has the power, the grounds for dissolution must be solid and verifiable in a court of law. The legal fraternity is divided on the legitimacy of the move.
+                             </p>
+                        </div>
+                    </div>
+                </td>
+
+                <!-- Vertical separator line -->
+                <td style="width: 2px; background-color: #555;"></td>
+                <td style="width: 7px;"></td>
+
+                <!-- Middle column: Benazir image and press conference -->
+                <td style="width: 34%; vertical-align: top;">
+                    <div style="display: flex; flex-direction: column; gap: 8px;">
+
+                        <!-- Image with side caption about political tensions -->
+                        <article style="width: 100%; height: 250px; border: 3px solid #2b1d19; display: flex; background-color: transparent;">
+                            <!-- Benazir Bhutto image -->
+                            <div style="width: 55%; height: 100%; border-right: 2px solid #2b1d19; position: relative;">
+                                <img src="images/second.PNG" alt="Benazir Bhutto" style="width: 100%; height: 100%; display: block; object-fit: cover; filter: grayscale(100%) contrast(1.1);">
+                            </div>
+                            <!-- Caption text beside image -->
+                            <div style="width: 45%; padding: 8px; display: flex; flex-direction: column; justify-content: center; font-size: 12px; line-height: 1.15; text-align: justify;">
+                                <b>Political Tensions Rise</b><br>
+                                Following the sudden announcement, party workers have started gathering outside the Secretariat. Sources indicate that the decision was taken after a late-night meeting with key stakeholders. The mood in the capital remains tense as security has been tightened around sensitive government buildings.
+                            </div>
+                        </article>
+
+                        <!-- Image caption header -->
+                        <div style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 4px 6px; text-align: center; font-weight: bold; display: flex; align-items: center; justify-content: center; border: 1px solid #000; text-transform: uppercase; font-size: 13px; line-height: 1.1;">
+                            Benazir Bhutto Addressing Press Conference
+                        </div>
+
+                        <!-- Press conference article -->
+                        <article style="background: rgba(225, 197, 164, 1); border: 1px solid #888; padding: 10px; position: relative; flex-grow: 1;">
+                            <div style="font-size: 12px; line-height: 1.15; text-align: justify;">
+                                <b>"We will fight back," says ousted PM.</b><br><br>
+                                In a crowded press conference immediately following the dissolution order, a defiant Benazir Bhutto termed the President's action as a 'constitutional coup'. She vehemently denied all charges of corruption and mismanagement, labeling them as politically motivated fabrications designed to subvert the will of the people.
+                                <br><br>
+                                Flanked by senior party leaders, she declared her intention to challenge the dissolution in the Supreme Court, expressing unwavering confidence that the judiciary would uphold the constitution. She appealed to her supporters to remain peaceful but steadfast, promising to launch a nationwide campaign to restore democracy. The atmosphere was charged with emotion as she vowed to fight this 'illegal' act on all fronts.
+                            </div>
+                        </article>
+                    </div>
+                </td>
+
+                <!-- Space between middle and right column -->
+                <td style="width: 7px;"></td>
+                <!-- Vertical separator line -->
+                <td style="width: 2px; background-color: #555;"></td>
+
+                <!-- Right column: Senate, Army, Cabinet and Foreign Office -->
+                <td style="width: 36%; vertical-align: top; padding-left: 7px;">
+                    <div style="display: flex; flex-direction: column; gap: 8px;">
+
+                        <!-- Two column articles: Senate Chairman and Army Alert -->
+                        <div style="display: flex; width: 100%; gap: 10px; margin-bottom: 5px; border-bottom: 1px solid #000; padding-bottom: 5px;">
+                            <article style="flex:1; display: flex; flex-direction: column; gap: 5px; font-size: 12px; line-height: 1.15; text-align: justify;">
+                                <span style="font-weight: 800; font-size: 13px; display: block; border-bottom: 1px solid #aaa; padding-bottom: 2px; margin-bottom: 4px;">Senate Chairman to take over?</span>
+                                Confusion prevails regarding the role of the Senate. However, constitutionally, the Senate remains intact despite the National Assembly's dissolution.
+                            </article>
+                            <article style="flex:1; display: flex; flex-direction: column; gap: 5px; font-size: 12px; line-height: 1.15; text-align: justify;">
+                                <span style="font-weight: 800; font-size: 13px; display: block; border-bottom: 1px solid #aaa; padding-bottom: 2px; margin-bottom: 4px;">Army on High Alert</span>
+                                Troops have been deployed to sensitive areas to prevent any unrest. The military has stated it remains neutral and supports the democratic process.
+                            </article>
+                        </div>
+
+                        <!-- Caretaker Cabinet header -->
+                        <div style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 4px 6px; text-align: center; font-weight: bold; display: flex; align-items: center; justify-content: center; border: 1px solid #000; text-transform: uppercase; font-size: 13px; line-height: 1.1;">
+                            Caretaker Cabinet Members
+                        </div>
+
+                        <!-- Cabinet members image -->
+                        <div style="width: 100%; height: 90px; border: 2px solid #2b1d19; margin: 4px 0;">
+                            <img src="images/third.PNG" alt="Cabinet Members" style="width: 100%; height: 100%; display: block; object-fit: fill; filter: grayscale(100%);">
+                        </div>
+
+                        <!-- Image caption -->
+                        <div style="font-size: 11px; line-height: 1.1; text-align: center; font-style: italic; border-bottom: 1px solid #888; margin-bottom: 5px;">
+                            Prominent leaders expected to join the interim setup: Jatoi, Mustafa Jatoi, Ghulam Mustafa, and others.
+                        </div>
+
+                        <!-- Political activity brief -->
+                        <div style="font-size: 12px; line-height: 1.15; text-align: justify; background: rgba(225, 197, 164, 1); padding: 5px;">
+                             <b>Political Activity Increases:</b><br>
+                             All parties are gearing up for the upcoming elections announced for 24th October. Election Commission has been directed to expedite preparations.
+                        </div>
+
+                        <!-- Foreign Office briefing article -->
+                        <article style="background-color: rgba(0,0,0,0.03); padding: 8px; border: 1px solid #aaa; flex-grow: 1;">
+                            <!-- Article header -->
+                            <div style="background-color: #2b1d19; color: rgba(225, 197, 164, 1); padding: 4px 6px; text-align: center; font-weight: bold; display: flex; align-items: center; justify-content: center; border: 1px solid #000; text-transform: uppercase; line-height: 1.1; font-size: 12px; margin-bottom: 5px;">
+                                Foreign Office briefing today
+                            </div>
+                            <!-- Article content -->
+                            <div style="font-size: 12px; line-height: 1.15; text-align: justify;">
+                                A spokesperson for the Foreign Office conducted a special briefing for Islamabad-based diplomats today to apprise them of the latest political developments. The briefing aimed to assure the international community that the dissolution was carried out strictly in accordance with constitutional provisions.
+                                <br><br>
+                                The interim government is fully committed to holding free, fair, and transparent elections within the stipulated timeframe of 90 days. The spokesperson emphasized that all international agreements and commitments remain intact and that the country's foreign policy continues to be guided by national interests.
+                            </div>
+                        </article>
+                    </div>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Footer section -->
+        <footer style="margin-top: 10px; border-top: 2px solid #000; padding-top: 5px; text-align: center; font-size: 10px;">
+            Jang Newspaper Recreation - Assignment 1
+        </footer>
+    </main>
+</body>
+</html>
